@@ -1,0 +1,11 @@
+protein,gene_name,description,log2_foldchange,foldchange,adj_p_value
+A0A0F6B5L6,proV,Glycine betaine transporter ATP-binding subunit OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=proV PE=4 SV=1,-4.945714386,0.032448275,8.22e-06
+A0A0F6B5L2,nrdH,Glutaredoxin-like protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=nrdH PE=4 SV=1,-4.52480044,0.043440953,1.57e-05
+A0A0F6B011,flgD,Basal-body rod modification protein FlgD OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=flgD PE=3 SV=1,-4.111047944,0.057869703,4.72e-05
+A0A0F6BB73,yjiY,Putative carbon starvation protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=yjiY PE=4 SV=1,-3.883324136,0.067764611,0.000128896
+A0A0F6B2U4,fliD,Flagellar hook-associated protein 2 OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=fliD PE=3 SV=1,-3.865724564,0.068596341,0.010703402
+A0A0F6AZI5,STM14_1165,Uncharacterized protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=STM14_1165 PE=4 SV=1,-3.796594238,0.07196333,0.00013325
+A0A0F6B557,STM14_3219,Uncharacterized protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=STM14_3219 PE=4 SV=1,-3.721259475,0.07582096,6.86e-05
+A0A0F6AW91,trbD,Conjugative transfer protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=trbD PE=4 SV=1,-3.662893701,0.078951271,1.45e-05
+A0A0F6AZH6,STM14_1156,Uncharacterized protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=STM14_1156 PE=4 SV=1,-3.581054704,0.083559363,0.03754759
+A0A0F6B0U8,ydiO,Putative acyl-CoA dehydrogenase OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=ydiO PE=3 SV=1,-3.449888835,0.091512407,1.45e-05

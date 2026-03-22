@@ -1,0 +1,11 @@
+protein,gene_name,description,log2_foldchange,foldchange,adj_p_value
+A0A0F6B1F3,pqaA,PhoPQ-regulated protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=pqaA PE=4 SV=1,6.894534665,118.9766511,8.22e-06
+A0A0F6B437,arnD,Probable 4-deoxy-4-formamido-L-arabinose-phosphoundecaprenol deformylase ArnD OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=arnD PE=3 SV=1,6.566567656,94.7837382,8.22e-06
+A0A0F6BAF0,basS,Sensor protein BasS/PmrB OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=basS PE=4 SV=1,6.542415512,93.21017282,8.22e-06
+A0A0F6BAF2,yjdB,Putative cell division protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=yjdB PE=4 SV=1,6.327971414,80.33581565,8.22e-06
+A0A0F6B506,sarA,Transposase-like protein OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=STM14_3166 PE=4 SV=1,6.039837618,65.79187933,0.036878063
+A0A0F6BAE4,phnO,Aminoalkylphosphonic acid N-acetyltransferase OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=phnO PE=4 SV=1,5.586550027,48.05284776,8.22e-06
+A0A0F6AXQ3,phnT,2-aminoethylphosphonate transporter OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=phnT PE=4 SV=1,5.371817143,41.40741234,1.27e-05
+A0A0F6B2S5,STM14_2358,Putative cell wall-associated hydrolase OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=STM14_2358 PE=4 SV=1,5.351636923,40.83224323,8.22e-06
+A0A0F6B0J4,yaoF,Putative hemolysin OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=yaoF PE=4 SV=1,4.940866385,30.71489157,4.67e-05
+A0A0F6B0D9,STM14_1480,PagJ OS=Salmonella typhimurium (strain 14028s / SGSC 2262) GN=STM14_1480 PE=4 SV=1,4.895470917,29.76347183,4.67e-05

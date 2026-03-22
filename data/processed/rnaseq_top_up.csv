@@ -1,0 +1,11 @@
+locus_tag,symbol,geneName,baseMean,log2FoldChange,padj
+STM14_RS10215,.,DUF5993 family protein,2292.326193,9.144225527,1.16e-190
+STM14_RS10220,.,disulfide bond formation protein B,7207.373918,9.079728852,5.29e-267
+STM14_RS19885,mgtC,MgtC family protein,2309.508037,9.009754383,7.76e-117
+STM14_RS12440,pagL,lipid A 3-O-deacylase PagL,3428.061808,8.763967344,0.0
+STM14_RS25180,.,PagK family vesicle-borne virulence factor,1718.998459,8.706173208,5.27e-204
+STM14_RS07050,pagD,virulence protein PagD,2400.719391,8.6821142,1.32e-238
+STM14_RS25190,.,IS630 family transposase,1507.330651,8.418901324,6.59e-286
+STM14_RS27080,.,hypothetical protein,494.3264675,8.282751231,1.82e-84
+STM14_RS26480,mgtR,protein MgtR,2264.772479,8.22641531,5.36e-173
+STM14_RS19880,mgtB,magnesium-translocating P-type ATPase,68025.99767,8.194666336,5.48e-47

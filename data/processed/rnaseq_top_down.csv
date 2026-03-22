@@ -1,0 +1,11 @@
+locus_tag,symbol,geneName,baseMean,log2FoldChange,padj
+STM14_RS23750,btsT,pyruvate/proton symporter BtsT,128899.5041,-9.75578857,0.0
+STM14_RS07170,zinT,metal-binding protein ZinT,37571.6803,-7.591312287,7.9e-12
+STM14_RS03325,fimA,type 1 fimbrial protein subunit FimA,4034.375227,-7.192302563,0.0
+STM14_RS02960,.,type B 50S ribosomal protein L31,3122.504719,-7.100818268,2.21e-09
+STM14_RS21940,.,16S ribosomal RNA,21.32280808,-6.478879166,
+STM14_RS02965,ykgO,type B 50S ribosomal protein L36,3862.214754,-6.471749031,1.3e-08
+STM14_RS16740,.,MFS transporter,5675.462949,-6.114776904,0.0
+STM14_RS23200,reiD,myo-inositol utilization transcriptional regulator ReiD,166.2731331,-6.029527652,4.25e-81
+STM14_RS03330,fimI,type 1 fimbrial protein subunit FimI,228.9856348,-5.977903163,1.61e-120
+STM14_RS08735,ompD,porin OmpD,112447.7987,-5.905859747,0.0
